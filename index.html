@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App - Modern</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="weather.css">
+</head>
+<body>
+    <div class="wrapper">
+        <!-- Header -->
+        <div class="header">
+            <h1>🌤️ Weather App</h1>
+            <p>Découvrez la météo en temps réel</p>
+        </div>
+
+        <!-- recherche-->
+        <div class="search-container">
+            <input 
+                type="text" 
+                id="searchInput" 
+                placeholder="Entrez le nom d'une ville..."
+                autocomplete="off"
+            >
+            <button class="search-btn" onclick="searchWeather()">
+                <i class="fas fa-search"></i> Rechercher
+            </button>
+        </div>
+
+        <!-- chargement-->
+        <div class="loading" id="loading">
+            <div class="spinner"></div>
+            <span>Chargement des données...</span>
+        </div>
+
+        <!-- Erreur-->
+        <div class="error" id="error">
+            <i class="fas fa-exclamation-circle error-icon"></i>
+            <span id="errorText"></span>
+        </div>
+
+        <!-- Main Weather -->
+        <div class="main-weather" id="mainWeather">
+            <div class="weather-header">
+                <div class="location-info">
+                    <h2 id="cityName"></h2>
+                    <p id="dateTime"></p>
+                </div>
+                <div class="weather-icon-main">
+                    <i id="iconMain" class="fas fa-cloud"></i>
+                </div>
+            </div>
+
+            <div>
+                <div class="temperature-main" id="temperature"></div>
+                <div class="description-main" id="description"></div>
+            </div>
+
+            <div class="weather-summary" id="weatherSummary"></div>
+
+            <div class="details-grid">
+                <div class="detail-card">
+                    <div class="detail-icon">
+                        <i class="fas fa-thermometer-half"></i>
+                    </div>
+                    <div class="detail-label">Ressenti</div>
+                    <div class="detail-value" id="feelsLike"></div>
+                </div>
+                <div class="detail-card">
+                    <div class="detail-icon">
+                        <i class="fas fa-droplet"></i>
+                    </div>
+                    <div class="detail-label">Humidité</div>
+                    <div class="detail-value" id="humidity"></div>
+                </div>
+                <div class="detail-card">
+                    <div class="detail-icon">
+                        <i class="fas fa-wind"></i>
+                    </div>
+                    <div class="detail-label">Vent</div>
+                    <div class="detail-value" id="windSpeed"></div>
+                </div>
+                <div class="detail-card">
+                    <div class="detail-icon">
+                        <i class="fas fa-gauge"></i>
+                    </div>
+                    <div class="detail-label">Pression</div>
+                    <div class="detail-value" id="pressure"></div>
+                </div>
+                <div class="detail-card">
+                    <div class="detail-icon">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <div class="detail-label">Visibilité</div>
+                    <div class="detail-value" id="visibility"></div>
+                </div>
+                <div class="detail-card">
+                    <div class="detail-icon">
+                        <i class="fas fa-cloud-rain"></i>
+                    </div>
+                    <div class="detail-label">Couverture</div>
+                    <div class="detail-value" id="clouds"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Forecast -->
+        <div class="forecast-section" id="forecastSection" style="display: none;">
+            <h3 class="forecast-title">📅 Prévisions sur 5 jours</h3>
+            <div class="forecast-grid" id="forecastGrid"></div>
+        </div>
+    </div>
+<script src="weather.js"></script>
+</body>
+</html>
