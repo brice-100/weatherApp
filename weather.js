@@ -117,11 +117,14 @@
             document.getElementById('clouds').textContent = `${clouds}%`;
 
             // Résumé météo
-            const summary = `Actuellement ${description} à ${city}. La température ressentie est de ${feelsLike}°C avec ${humidity}% d'humidité.`;
+            const summary= `Actuellement ${description} à ${city}. La température ressentie est de ${feelsLike}°C avec ${humidity}% d'humidité.`;
             document.getElementById('weatherSummary').textContent = summary;
+            
 
             mainWeather.classList.add('active');
+            
         }
+        
 
         function displayForecast(data) {
             const forecastGrid = document.getElementById('forecastGrid');

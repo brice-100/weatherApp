@@ -7,7 +7,7 @@
 
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            background: linear-gradient(135deg, #1e1e1e 0%, #1e1e1e 100%);
             min-height: 100vh;
             padding: 20px;
             position: relative;
@@ -94,7 +94,7 @@
             cursor: pointer;
             box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
             transition: all 0.3s ease;
-            color: #667eea;
+            background-color: #667eea;
             font-weight: 600;
         }
 
@@ -109,7 +109,7 @@
 
         /* Main Weather Card */
         .main-weather {
-            background: rgba(255, 255, 255, 0.95);
+            background: rgba(0, 0, 0, 0.95);
             border-radius: 30px;
             padding: 50px;
             margin-bottom: 40px;
@@ -143,14 +143,14 @@
 
         .location-info h2 {
             font-size: 36px;
-            color: #333;
+            color: white;
             margin-bottom: 5px;
             font-weight: 700;
         }
 
         .location-info p {
             font-size: 16px;
-            color: #999;
+            color: white;
         }
 
         .weather-icon-main {
@@ -169,7 +169,7 @@
 
         .description-main {
             font-size: 20px;
-            color: #666;
+            color: white;
             text-transform: capitalize;
             margin-bottom: 30px;
         }
@@ -185,7 +185,7 @@
         }
 
         .detail-card {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            background: linear-gradient(135deg, #1e1e1e 0%, #1e1e1e 100%);
             padding: 20px;
             border-radius: 20px;
             text-align: center;
@@ -195,7 +195,7 @@
 
         .detail-card:hover {
             transform: translateY(-5px);
-            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.3);
+            box-shadow: 0 10px 30px rgba(18, 22, 37, 0.3);
         }
 
         .detail-label {
@@ -237,7 +237,7 @@
         }
 
         .forecast-card {
-            background: rgba(255, 255, 255, 0.95);
+            background: rgba(0, 0, 2, 0.95);
             border-radius: 20px;
             padding: 25px;
             text-align: center;
@@ -254,7 +254,7 @@
         .forecast-day {
             font-size: 16px;
             font-weight: 600;
-            color: #333;
+            color: white;
             margin-bottom: 15px;
         }
 
@@ -267,7 +267,7 @@
         .forecast-temp {
             font-size: 24px;
             font-weight: bold;
-            color: #333;
+            color: white;
             margin-bottom: 10px;
         }
 
@@ -368,7 +368,7 @@
         }
 
         .weather-summary {
-            background: rgba(102, 126, 234, 0.1);
+            background: rgba(255, 255, 255, 0.95);
             padding: 20px;
             border-radius: 15px;
             margin-bottom: 30px;
@@ -376,7 +376,6 @@
         }
 
         .weather-summary p {
-            color: #333;
             font-size: 16px;
             line-height: 1.6;
         }
